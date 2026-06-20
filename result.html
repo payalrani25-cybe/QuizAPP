@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz - Results</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div id="results-page"> <h1>Great Job!</h1>
+            <p id="score-text"></p>
+            <button id="restart-btn" class="action-btn">Try Again</button>
+        </div>
+    </div>
+
+    <script>
+        const finalScore = localStorage.getItem('quizScore') || 0;
+        const totalQuestions = localStorage.getItem('totalQuestions') || 15;
+
+        document.getElementById('score-text').innerText = `You scored ${finalScore} out of ${totalQuestions}!`;
+
+        document.getElementById('restart-btn').addEventListener('click', () => {
+            localStorage.clear();
+            window.location.href = "index.html";
+        });
+    </script>
+</body>
+</html>

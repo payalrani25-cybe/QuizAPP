@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz - Start</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <div id="start-page">
+            <h1>Ready to Quiz?</h1>
+            <p style="margin-bottom: 2rem; color: #64748b;">Test your knowledge in JS, HTML, and CSS!</p>
+            <button id="start-btn" class="action-btn">Start My Quiz</button>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('start-btn').addEventListener('click', () => {
+            localStorage.clear(); 
+            window.location.href = "question.html"; 
+        });
+    </script>
+</body>
+</html>
